@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Dark-mode developer coding illustration">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    <linearGradient id="windowBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131c2e" />
+      <stop offset="100%" stop-color="#0d1424" />
+    </linearGradient>
+
+    <linearGradient id="windowBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <radialGradient id="ambientCyan" cx="72%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="sparkLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="60%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="codeGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020617" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Subtle dark canvas frame -->
+  <rect x="0.75" y="0.75" width="418.5" height="298.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="418" height="298" rx="14" fill="url(#codeGrid)" />
+  <rect x="1" y="1" width="418" height="298" rx="14" fill="url(#ambientCyan)" />
+
+  <!-- Decorative orbit arc & nodes behind window -->
+  <circle cx="348" cy="64" r="54" fill="none" stroke="#22d3ee" stroke-opacity="0.14" stroke-dasharray="4 6" />
+  <circle cx="48" cy="242" r="34" fill="none" stroke="#38bdf8" stroke-opacity="0.12" />
+  <circle cx="384" cy="112" r="2.5" fill="#22d3ee" opacity="0.65" />
+  <circle cx="36" cy="52" r="2" fill="#38bdf8" opacity="0.55" />
+
+  <!-- Floating Code Editor Window -->
+  <g filter="url(#shadow)">
+    <rect x="26" y="28" width="352" height="224" rx="11" fill="url(#windowBg)" stroke="url(#windowBorder)" stroke-width="1.3" />
+
+    <!-- Header bar -->
+    <path d="M 27 39 Q 27 29 37 29 L 367 29 Q 377 29 377 39 L 377 61 L 27 61 Z" fill="#0f172a" />
+    <line x1="27" y1="61" x2="377" y2="61" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Window control dots -->
+    <circle cx="46" cy="45" r="4.5" fill="#ef4444" fill-opacity="0.82" />
+    <circle cx="62" cy="45" r="4.5" fill="#f59e0b" fill-opacity="0.82" />
+    <circle cx="78" cy="45" r="4.5" fill="#22c55e" fill-opacity="0.82" />
+
+    <!-- Active tab -->
+    <rect x="102" y="34" width="118" height="27" rx="5" fill="#131c2e" />
+    <line x1="106" y1="60.5" x2="216" y2="60.5" stroke="#22d3ee" stroke-width="2" />
+    <circle cx="116" cy="47.5" r="2.5" fill="#22d3ee" />
+    <text x="125" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.2" fill="#e2e8f0">edge_vision.py</text>
+
+    <!-- Secondary tab label -->
+    <text x="234" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.2" fill="#64748b">api.py</text>
+
+    <!-- Code lines -->
+    <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.2">
+      <!-- Line numbers -->
+      <g fill="#475569" text-anchor="end">
+        <text x="51" y="88">01</text>
+        <text x="51" y="106">02</text>
+        <text x="51" y="124">03</text>
+        <text x="51" y="142">04</text>
+        <text x="51" y="160">05</text>
+        <text x="51" y="178">06</text>
+        <text x="51" y="196">07</text>
+        <text x="51" y="214">08</text>
+        <text x="51" y="232">09</text>
+      </g>
+
+      <!-- Vertical gutter separator -->
+      <line x1="60" y1="74" x2="60" y2="238" stroke="#1e293b" stroke-width="1" />
+
+      <!-- Syntax-highlighted code -->
+      <text x="72" y="88"><tspan fill="#38bdf8">import</tspan> <tspan fill="#e2e8f0">cv2</tspan></text>
+      <text x="72" y="106"><tspan fill="#38bdf8">from</tspan> <tspan fill="#e2e8f0">edge</tspan> <tspan fill="#38bdf8">import</tspan> <tspan fill="#67e8f9">YOLOPipeline</tspan></text>
+
+      <text x="72" y="142"><tspan fill="#c084fc">class</tspan> <tspan fill="#22d3ee">SensorNode</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#67e8f9">YOLOPipeline</tspan><tspan fill="#94a3b8">):</tspan></text>
+      <text x="90" y="160"><tspan fill="#38bdf8">def</tspan> <tspan fill="#67e8f9">__init__</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">, dev):</tspan></text>
+      <text x="108" y="178"><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.fps = </tspan><tspan fill="#4ade80">30</tspan></text>
+      <text x="108" y="196"><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.target = </tspan><tspan fill="#4ade80">"jetson"</tspan></text>
+
+      <text x="90" y="214"><tspan fill="#38bdf8">def</tspan> <tspan fill="#67e8f9">stream</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">, x):</tspan></text>
+      <text x="108" y="232"><tspan fill="#38bdf8">return</tspan> <tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.run(x)</tspan></text>
+
+      <!-- Blinking cyan cursor -->
+      <rect x="240" y="221" width="6.5" height="13" rx="1" fill="#22d3ee" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.48;0.52;1" dur="1.15s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </g>
+
+  <!-- Floating Mini Telemetry Card (Bottom-Right) -->
+  <g filter="url(#shadow)">
+    <rect x="262" y="218" width="136" height="60" rx="9" fill="#0b1322" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.2" />
+
+    <circle cx="276" cy="233" r="3" fill="#22d3ee" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="285" y="236" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.0" fill="#67e8f9">PRECISION</text>
+    <text x="386" y="236" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" fill="#4ade80">96.4%</text>
+
+    <!-- Sparkline area & curve -->
+    <path d="M 274 268 L 288 263 L 304 265 L 320 256 L 336 258 L 352 248 L 368 250 L 384 242 L 384 270 L 274 270 Z" fill="url(#sparkFill)" />
+    <path d="M 274 268 L 288 263 L 304 265 L 320 256 L 336 258 L 352 248 L 368 250 L 384 242" fill="none" stroke="url(#sparkLine)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="384" cy="242" r="2.6" fill="#67e8f9" filter="url(#softGlow)" />
+  </g>
+</svg>
