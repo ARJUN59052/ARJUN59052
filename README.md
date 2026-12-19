@@ -20,7 +20,7 @@
 
 ### `01 / ABOUT ME`
 
-<img align="right" width="300" src="./coding.svg" alt="Edge vision and systems engineering code illustration" />
+<img align="right" width="340" src="./coding.svg" alt="Edge-to-cloud system topology schematic" />
 
 Computer Science Engineering graduate (**B.E., 2022–2026**) and Software & Systems Engineer specializing in full-stack web development, low-latency Python APIs, embedded IoT, edge AI, and cybersecurity.
 Previously engineered real-time telemetry pipelines (`10,000+` daily requests, `<150ms`) and `30 FPS` edge OpenCV/YOLO deployments at **Sortyx Venture Pvt. Ltd.**, with cybersecurity internship experience at **Retech Solution Pvt. Ltd.**

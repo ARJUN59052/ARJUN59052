@@ -1,138 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Dark-mode developer coding illustration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 264" width="420" height="264" role="img" aria-label="Edge-to-cloud system topology schematic">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1220" />
-      <stop offset="100%" stop-color="#0d1117" />
-    </linearGradient>
-
-    <linearGradient id="windowBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131c2e" />
-      <stop offset="100%" stop-color="#0d1424" />
-    </linearGradient>
-
-    <linearGradient id="windowBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
-    </linearGradient>
-
-    <radialGradient id="ambientCyan" cx="72%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
-    </radialGradient>
-
-    <linearGradient id="sparkLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3b82f6" />
-      <stop offset="60%" stop-color="#06b6d4" />
-      <stop offset="100%" stop-color="#67e8f9" />
-    </linearGradient>
-
-    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
-    </linearGradient>
-
-    <pattern id="codeGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
-    </pattern>
-
-    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.8" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
-      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020617" flood-opacity="0.65" />
-    </filter>
+    <marker id="arrow" viewBox="0 0 8 8" refX="4" refY="6" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 4 6 L 7 2" fill="none" stroke="#475569" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
   </defs>
 
-  <!-- Subtle dark canvas frame -->
-  <rect x="0.75" y="0.75" width="418.5" height="298.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
-  <rect x="1" y="1" width="418" height="298" rx="14" fill="url(#codeGrid)" />
-  <rect x="1" y="1" width="418" height="298" rx="14" fill="url(#ambientCyan)" />
+  <!-- Native GitHub dark card surface -->
+  <rect x="0.5" y="0.5" width="419" height="263" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
 
-  <!-- Decorative orbit arc & nodes behind window -->
-  <circle cx="348" cy="64" r="54" fill="none" stroke="#22d3ee" stroke-opacity="0.14" stroke-dasharray="4 6" />
-  <circle cx="48" cy="242" r="34" fill="none" stroke="#38bdf8" stroke-opacity="0.12" />
-  <circle cx="384" cy="112" r="2.5" fill="#22d3ee" opacity="0.65" />
-  <circle cx="36" cy="52" r="2" fill="#38bdf8" opacity="0.55" />
+  <!-- Minimal Header -->
+  <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#8b949e">SYSTEM TOPOLOGY</text>
+  <circle cx="364" cy="24.5" r="2.5" fill="#22d3ee" />
+  <text x="373" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.4" fill="#22d3ee">PROD</text>
+  <line x1="20" y1="40" x2="400" y2="40" stroke="#21262d" stroke-width="1" />
 
-  <!-- Floating Code Editor Window -->
-  <g filter="url(#shadow)">
-    <rect x="26" y="28" width="352" height="224" rx="11" fill="url(#windowBg)" stroke="url(#windowBorder)" stroke-width="1.3" />
+  <!-- Tier 1: Edge Layer -->
+  <rect x="20" y="54" width="380" height="40" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="20" y="54" width="2.5" height="40" rx="1" fill="#22d3ee" />
+  <text x="34" y="71" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">01 / EDGE</text>
+  <text x="34" y="85" font-family="'Segoe UI', -apple-system, 'Inter', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">ESP32 · Raspberry Pi · Jetson Nano</text>
+  <text x="386" y="78" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5" fill="#7d8590">OpenCV / YOLO</text>
 
-    <!-- Header bar -->
-    <path d="M 27 39 Q 27 29 37 29 L 367 29 Q 377 29 377 39 L 377 61 L 27 61 Z" fill="#0f172a" />
-    <line x1="27" y1="61" x2="377" y2="61" stroke="#1e293b" stroke-width="1" />
+  <!-- Connector 1 -> 2 -->
+  <line x1="68" y1="94" x2="68" y2="112" stroke="#30363d" stroke-width="1" marker-end="url(#arrow)" />
+  <text x="80" y="106" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.2" letter-spacing="0.8" fill="#6e7681">I2C / UART · &lt;0.2% loss</text>
 
-    <!-- Window control dots -->
-    <circle cx="46" cy="45" r="4.5" fill="#ef4444" fill-opacity="0.82" />
-    <circle cx="62" cy="45" r="4.5" fill="#f59e0b" fill-opacity="0.82" />
-    <circle cx="78" cy="45" r="4.5" fill="#22c55e" fill-opacity="0.82" />
+  <!-- Tier 2: API & Ingestion -->
+  <rect x="20" y="114" width="380" height="40" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="20" y="114" width="2.5" height="40" rx="1" fill="#38bdf8" />
+  <text x="34" y="131" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">02 / INGEST &amp; API</text>
+  <text x="34" y="145" font-family="'Segoe UI', -apple-system, 'Inter', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">Python REST Pipelines</text>
+  <text x="386" y="138" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5" fill="#7d8590">10K+ req/d · &lt;150ms</text>
 
-    <!-- Active tab -->
-    <rect x="102" y="34" width="118" height="27" rx="5" fill="#131c2e" />
-    <line x1="106" y1="60.5" x2="216" y2="60.5" stroke="#22d3ee" stroke-width="2" />
-    <circle cx="116" cy="47.5" r="2.5" fill="#22d3ee" />
-    <text x="125" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.2" fill="#e2e8f0">edge_vision.py</text>
+  <!-- Connector 2 -> 3 -->
+  <line x1="68" y1="154" x2="68" y2="172" stroke="#30363d" stroke-width="1" marker-end="url(#arrow)" />
+  <text x="80" y="166" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.2" letter-spacing="0.8" fill="#6e7681">HTTPS · Live telemetry streams</text>
 
-    <!-- Secondary tab label -->
-    <text x="234" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.2" fill="#64748b">api.py</text>
+  <!-- Tier 3: Web & Data -->
+  <rect x="20" y="174" width="380" height="40" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="20" y="174" width="2.5" height="40" rx="1" fill="#475569" />
+  <text x="34" y="191" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">03 / CLIENT &amp; STORE</text>
+  <text x="34" y="205" font-family="'Segoe UI', -apple-system, 'Inter', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">React · TypeScript · Supabase</text>
+  <text x="386" y="198" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5" fill="#7d8590">12+ channels</text>
 
-    <!-- Code lines -->
-    <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.2">
-      <!-- Line numbers -->
-      <g fill="#475569" text-anchor="end">
-        <text x="51" y="88">01</text>
-        <text x="51" y="106">02</text>
-        <text x="51" y="124">03</text>
-        <text x="51" y="142">04</text>
-        <text x="51" y="160">05</text>
-        <text x="51" y="178">06</text>
-        <text x="51" y="196">07</text>
-        <text x="51" y="214">08</text>
-        <text x="51" y="232">09</text>
-      </g>
+  <!-- KPI Footer Strip -->
+  <line x1="20" y1="226" x2="400" y2="226" stroke="#21262d" stroke-width="1" />
 
-      <!-- Vertical gutter separator -->
-      <line x1="60" y1="74" x2="60" y2="238" stroke="#1e293b" stroke-width="1" />
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
+    <text x="20" y="242" font-size="11" font-weight="700" fill="#e6edf3">30 FPS</text>
+    <text x="20" y="253" font-size="7.5" letter-spacing="1.2" fill="#6e7681">EDGE RATE</text>
 
-      <!-- Syntax-highlighted code -->
-      <text x="72" y="88"><tspan fill="#38bdf8">import</tspan> <tspan fill="#e2e8f0">cv2</tspan></text>
-      <text x="72" y="106"><tspan fill="#38bdf8">from</tspan> <tspan fill="#e2e8f0">edge</tspan> <tspan fill="#38bdf8">import</tspan> <tspan fill="#67e8f9">YOLOPipeline</tspan></text>
+    <line x1="146" y1="233" x2="146" y2="254" stroke="#21262d" stroke-width="1" />
+    <text x="164" y="242" font-size="11" font-weight="700" fill="#e6edf3">96.4%</text>
+    <text x="164" y="253" font-size="7.5" letter-spacing="1.2" fill="#6e7681">ANOMALY PREC.</text>
 
-      <text x="72" y="142"><tspan fill="#c084fc">class</tspan> <tspan fill="#22d3ee">SensorNode</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#67e8f9">YOLOPipeline</tspan><tspan fill="#94a3b8">):</tspan></text>
-      <text x="90" y="160"><tspan fill="#38bdf8">def</tspan> <tspan fill="#67e8f9">__init__</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">, dev):</tspan></text>
-      <text x="108" y="178"><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.fps = </tspan><tspan fill="#4ade80">30</tspan></text>
-      <text x="108" y="196"><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.target = </tspan><tspan fill="#4ade80">"jetson"</tspan></text>
-
-      <text x="90" y="214"><tspan fill="#38bdf8">def</tspan> <tspan fill="#67e8f9">stream</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">, x):</tspan></text>
-      <text x="108" y="232"><tspan fill="#38bdf8">return</tspan> <tspan fill="#f8fafc">self</tspan><tspan fill="#94a3b8">.run(x)</tspan></text>
-
-      <!-- Blinking cyan cursor -->
-      <rect x="240" y="221" width="6.5" height="13" rx="1" fill="#22d3ee" filter="url(#softGlow)">
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.48;0.52;1" dur="1.15s" repeatCount="indefinite" />
-      </rect>
-    </g>
-  </g>
-
-  <!-- Floating Mini Telemetry Card (Bottom-Right) -->
-  <g filter="url(#shadow)">
-    <rect x="262" y="218" width="136" height="60" rx="9" fill="#0b1322" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.2" />
-
-    <circle cx="276" cy="233" r="3" fill="#22d3ee" filter="url(#softGlow)">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
-    </circle>
-    <text x="285" y="236" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.0" fill="#67e8f9">PRECISION</text>
-    <text x="386" y="236" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="8.5" fill="#4ade80">96.4%</text>
-
-    <!-- Sparkline area & curve -->
-    <path d="M 274 268 L 288 263 L 304 265 L 320 256 L 336 258 L 352 248 L 368 250 L 384 242 L 384 270 L 274 270 Z" fill="url(#sparkFill)" />
-    <path d="M 274 268 L 288 263 L 304 265 L 320 256 L 336 258 L 352 248 L 368 250 L 384 242" fill="none" stroke="url(#sparkLine)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-    <circle cx="384" cy="242" r="2.6" fill="#67e8f9" filter="url(#softGlow)" />
+    <line x1="290" y1="233" x2="290" y2="254" stroke="#21262d" stroke-width="1" />
+    <text x="308" y="242" font-size="11" font-weight="700" fill="#e6edf3">99.5%</text>
+    <text x="308" y="253" font-size="7.5" letter-spacing="1.2" fill="#6e7681">UPTIME</text>
   </g>
 </svg>
