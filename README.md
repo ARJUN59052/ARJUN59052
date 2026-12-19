@@ -86,13 +86,13 @@ Previously engineered real-time telemetry pipelines (`10,000+` daily requests, `
       <h4>01 — Water Monitoring Web Dashboard</h4>
       <p>Interactive real-time telemetry console processing live field dataset streams to achieve <strong>96.4%</strong> environmental anomaly detection precision while cutting rendering latency by <strong>40%</strong>.</p>
       <p><sub><code>React</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>Vite</code> &nbsp;·&nbsp; <code>AI APIs</code></sub></p>
-      <p><a href="https://github.com/ARJUN59052?tab=repositories"><strong>View on GitHub →</strong></a></p>
+      <p><a href="https://github.com/ARJUN59052/Water-Monitoring-System"><strong>View Repository →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>02 — Online Biometric Voting System</h4>
       <p>Full-stack, fault-tolerant election portal with optical fingerprint verification reaching <strong>98.8%</strong> authentication accuracy across authentic user records with zero duplicate entries.</p>
       <p><sub><code>React</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>Supabase</code></sub></p>
-      <p><a href="https://github.com/ARJUN59052?tab=repositories"><strong>View on GitHub →</strong></a></p>
+      <p><a href="https://github.com/ARJUN59052/Online-fingerprint-voting-system-"><strong>View Repository →</strong></a></p>
     </td>
   </tr>
   <tr>
