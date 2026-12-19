@@ -45,33 +45,33 @@ Previously engineered real-time telemetry pipelines (`10,000+` daily requests, `
 
 <br />
 
-<p><strong>AI / EMBEDDED SYSTEMS</strong></p>
+<p><strong>WEB & BACKEND</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=opencv,raspberrypi&theme=dark" alt="AI and Embedded Systems: OpenCV, Raspberry Pi" />
-</p>
-<p><sub><code>YOLO</code> &nbsp;·&nbsp; <code>Applied ML</code> &nbsp;·&nbsp; <code>ESP32</code> &nbsp;·&nbsp; <code>Jetson Nano</code> &nbsp;·&nbsp; <code>I2C / UART</code></sub></p>
-
-<br />
-
-<p><strong>WEB & BACKEND DEVELOPMENT</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,vite,supabase&theme=dark" alt="Web and Backend Development: React, Node.js, Vite, Supabase" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,vite,supabase,tailwind&theme=dark" alt="Web and Backend: React, Node.js, Vite, Supabase, Tailwind CSS" />
 </p>
 <p><sub><code>RESTful APIs</code> &nbsp;·&nbsp; <code>Real-Time Telemetry</code></sub></p>
 
 <br />
 
-<p><strong>SYSTEMS & SECURITY</strong></p>
+<p><strong>SYSTEMS & EMBEDDED</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" alt="Systems and Security: Linux, Bash" />
+  <img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" alt="Systems and Embedded: Raspberry Pi" />
 </p>
-<p><sub><code>Computer Networks</code> &nbsp;·&nbsp; <code>Cybersecurity</code> &nbsp;·&nbsp; <code>Data Structures</code></sub></p>
+<p><sub><code>IoT Development</code> &nbsp;·&nbsp; <code>ESP32</code> &nbsp;·&nbsp; <code>Raspberry Pi</code> &nbsp;·&nbsp; <code>Jetson Nano</code> &nbsp;·&nbsp; <code>I2C</code> &nbsp;·&nbsp; <code>UART</code></sub></p>
+
+<br />
+
+<p><strong>DATA, AI & SECURITY</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="Data, AI and Security: OpenCV" />
+</p>
+<p><sub><code>Computer Networks</code> &nbsp;·&nbsp; <code>Cybersecurity</code> &nbsp;·&nbsp; <code>Data Structures</code> &nbsp;·&nbsp; <code>Applied ML</code> &nbsp;·&nbsp; <code>OpenCV/YOLO</code></sub></p>
 
 <br />
 
 <p><strong>TOOLS</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,ps&theme=dark" alt="Tools: Git, GitHub, VS Code, Adobe Photoshop" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,vercel,ps&theme=dark" alt="Tools: Git, GitHub, VS Code, Linux, Bash, Vercel, Adobe Photoshop" />
 </p>
 
 </div>
